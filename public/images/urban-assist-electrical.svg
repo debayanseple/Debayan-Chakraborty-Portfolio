@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#EFECE6"/>
+      <stop offset="100%" stop-color="#E5E0D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <!-- Top-right UA logo -->
+  <g transform="translate(565,44)">
+    <rect width="48" height="48" rx="12" fill="#0B2545"/>
+    <text x="24" y="33" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">UA</text>
+    <text x="60" y="21" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" fill="#0B2545">Urban</text>
+    <text x="60" y="45" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" fill="#F97316">Assist</text>
+  </g>
+  <!-- Headline -->
+  <text x="56" y="138" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="82" letter-spacing="-2.5" fill="#0B2545">Electrical,</text>
+  <text x="56" y="226" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="82" letter-spacing="-2.5" fill="#0066CC">sorted.</text>
+  <path d="M58 242 Q180 234 315 244" stroke="#F97316" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <text x="56" y="294" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="28" fill="#1E293B">Rewiring, sockets, lighting</text>
+  <text x="56" y="330" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="28" fill="#1E293B">&amp; EICR safety checks</text>
+  <!-- Central Service Card -->
+  <rect x="76" y="410" width="648" height="295" rx="26" fill="#FFFFFF" fill-opacity="0.9" stroke="#DDD6CA" stroke-width="2"/>
+  <circle cx="176" cy="558" r="64" fill="#FFF7ED"/>
+  <path d="M184 510 L150 562 H176 L168 606 L204 552 H178 Z" fill="#F97316"/>
+  <text x="276" y="514" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="30" fill="#0B2545">NICEIC Certified Electricians</text>
+  <text x="276" y="556" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="22" fill="#475569">Fault finding • EV chargers • Smart lighting</text>
+  <rect x="276" y="582" width="185" height="40" rx="20" fill="#E0F2FE"/>
+  <text x="368" y="609" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="18" fill="#0369A1">12-month warranty</text>
+  <rect x="476" y="582" width="165" height="40" rx="20" fill="#FFF7ED"/>
+  <text x="558" y="609" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="18" fill="#C2410C">Safety tested</text>
+  <!-- Trust Pill -->
+  <rect x="86" y="766" width="628" height="62" rx="31" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE5F0" stroke-width="1.5"/>
+  <text x="400" y="805" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="21" fill="#0B2545">✓ Vetted pros   •   Fixed prices   •   Free cancellation</text>
+  <!-- Bottom Navy Bar -->
+  <rect y="868" width="800" height="132" fill="#0B2545"/>
+  <text x="46" y="920" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF">Urban Assist —</text>
+  <text x="46" y="952" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="20" fill="#CBD5E1">London &amp; the South East</text>
+  <rect x="488" y="896" width="272" height="66" rx="33" fill="#F97316"/>
+  <text x="624" y="937" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Book a vetted pro  →</text>
+</svg>

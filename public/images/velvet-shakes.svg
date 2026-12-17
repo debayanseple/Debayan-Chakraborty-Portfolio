@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF3E3"/>
+      <stop offset="100%" stop-color="#F2E4C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <!-- Top Logo -->
+  <g transform="translate(52,44)">
+    <circle cx="32" cy="32" r="28" fill="#FFFFFF" stroke="#4C236B" stroke-width="3"/>
+    <text x="32" y="42" text-anchor="middle" font-size="30">🧇</text>
+    <text x="74" y="28" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#4C236B">Velvet</text>
+    <text x="74" y="54" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#4C236B">Waffles</text>
+  </g>
+  <!-- Headline -->
+  <text x="400" y="185" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="60" fill="#4C236B">Chilled Shakes &amp;</text>
+  <text x="400" y="255" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="64" fill="#4C236B">Cold Coffee!</text>
+  <rect x="215" y="286" width="370" height="48" rx="24" fill="#4C236B"/>
+  <text x="400" y="317" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="21" fill="#FAF3E3">Sip the Velvet Vibe • 100% Veg</text>
+  <!-- Two Feature Cards -->
+  <rect x="64" y="380" width="320" height="420" rx="28" fill="#FFFFFF" stroke="#E5D4B3" stroke-width="2"/>
+  <circle cx="224" cy="520" r="82" fill="#4C236B" fill-opacity="0.1"/>
+  <text x="224" y="542" text-anchor="middle" font-size="84">🥤</text>
+  <text x="224" y="655" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="28" fill="#4C236B">Belgian Choco</text>
+  <text x="224" y="692" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="28" fill="#4C236B">Thick Shake</text>
+  <text x="224" y="738" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#6B4F4F">Dark cocoa • Whipped cream</text>
+
+  <rect x="416" y="380" width="320" height="420" rx="28" fill="#FFFFFF" stroke="#E5D4B3" stroke-width="2"/>
+  <circle cx="576" cy="520" r="82" fill="#D97706" fill-opacity="0.12"/>
+  <text x="576" y="542" text-anchor="middle" font-size="84">🧋</text>
+  <text x="576" y="655" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="28" fill="#4C236B">Iced Caramel</text>
+  <text x="576" y="692" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="28" fill="#4C236B">Cold Coffee</text>
+  <text x="576" y="738" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#6B4F4F">Rich espresso • Chilled milk</text>
+  <!-- Bottom Purple Bar -->
+  <rect y="876" width="800" height="124" fill="#3B1A54"/>
+  <text x="400" y="934" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Dabore More, Rupnarayanpur, WB 713386</text>
+  <text x="400" y="968" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="500" font-size="18" fill="#FDE68A">+91 8250445996  •  @velvet_waffles_</text>
+</svg>
